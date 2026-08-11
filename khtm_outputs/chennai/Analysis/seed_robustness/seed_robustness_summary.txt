@@ -1,0 +1,12 @@
+Seed-robustness summary — Chennai
+Protocol: fixed calibrated params + fixed eval scenarios; only rollout seed varies.
+Seeds: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+Eval horizon: 12 steps
+
+Entries are mean ± std across seeds.
+
+Dir  Model    N_seeds  N_scen  Conflict         Mean NN        P10 NN         Same-cell        BLEU-2           ADE            FDE             R_unsup          NLL_trans      
+---  -------  -------  ------  ---------------  -------------  -------------  ---------------  ---------------  -------------  --------------  ---------------  ---------------
+A    SA-KHTM  10       570     0.5726 ± 0.0083  4.014 ± 0.014  0.523 ± 0.048  0.7464 ± 0.0115  0.3164 ± 0.0026  6.621 ± 0.024  11.730 ± 0.059  0.0000 ± 0.0000  0.6265 ± 0.0019
+A    IA-KHTM  10       570     0.7004 ± 0.0099  4.524 ± 0.022  0.207 ± 0.024  1.0019 ± 0.0149  0.2918 ± 0.0018  7.016 ± 0.026  12.422 ± 0.057  0.0000 ± 0.0000  0.6980 ± 0.0014
+

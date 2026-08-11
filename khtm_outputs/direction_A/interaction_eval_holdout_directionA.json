@@ -1,0 +1,85 @@
+{
+  "eval_horizon_steps": 60,
+  "real": {
+    "avg_same_cell_conflicts": 0.9108742836614558,
+    "max_same_cell_conflicts": 2.449685534591195,
+    "conflict_rate": 0.6409201370960135,
+    "mean_nn_distance": 6.587070867720846,
+    "p10_nn_distance": 0.15053760839171493,
+    "min_nn_distance": 0.0,
+    "ego_mean_nn_distance": 5.530974161042008,
+    "ego_p10_nn_distance": 0.8091622295281455,
+    "mean_occ_per_active_cell": 1.1782322602887247,
+    "mean_unique_cell_ratio": 0.8698751023340778,
+    "physical_clearance_violation_rate": 0.03084578053892781
+  },
+  "generated_no_interaction": {
+    "avg_same_cell_conflicts": 0.7819050417625303,
+    "max_same_cell_conflicts": 2.20125786163522,
+    "conflict_rate": 0.5757622741481948,
+    "mean_nn_distance": 6.627949250416783,
+    "p10_nn_distance": 0.2873121105723954,
+    "min_nn_distance": 0.0,
+    "ego_mean_nn_distance": 5.642143677764758,
+    "ego_p10_nn_distance": 0.9824692729414247,
+    "mean_occ_per_active_cell": 1.1488512457170932,
+    "mean_unique_cell_ratio": 0.8882992797482101,
+    "pairwise_distance_w1": 1.1493860339767723,
+    "lateral_position_w1": 31.975532639126627,
+    "physical_clearance_violation_rate": 0.037662631946673714
+  },
+  "generated_with_interaction": {
+    "avg_same_cell_conflicts": 0.8306266344448788,
+    "max_same_cell_conflicts": 2.2327044025157234,
+    "conflict_rate": 0.6190535391461667,
+    "mean_nn_distance": 6.733290592370085,
+    "p10_nn_distance": 0.117454711355906,
+    "min_nn_distance": 0.0,
+    "ego_mean_nn_distance": 5.96301591076226,
+    "ego_p10_nn_distance": 0.8841387270475092,
+    "mean_occ_per_active_cell": 1.1552517533929334,
+    "mean_unique_cell_ratio": 0.8813390522221602,
+    "pairwise_distance_w1": 1.4360694780165018,
+    "lateral_position_w1": 30.90119093841628,
+    "physical_clearance_violation_rate": 0.05285420246615179
+  },
+  "n_scenarios": 318,
+  "mean_per_agent_bleu2_vs_real_no_interaction": 0.4666940062649013,
+  "mean_per_agent_bleu2_vs_real_with_interaction": 0.4170003647822931,
+  "jsd_no_interaction": 0.4583474629190455,
+  "jsd_with_interaction": 0.3811099174369694,
+  "mean_ade_no_interaction": 7.079641783901522,
+  "mean_fde_no_interaction": 11.050934271793468,
+  "mean_ade_with_interaction": 7.3665503273284925,
+  "mean_fde_with_interaction": 11.173600584244442,
+  "physical_error_with_interaction": {
+    "physical_score": 0.3965779489835976,
+    "e_conflict_rate": 0.0218665979498468,
+    "e_mean_nn": 0.022197988694150992,
+    "e_avg_same_cell_conflicts": 0.08809958811659965,
+    "e_p10_nn": 0.1323315881432357
+  },
+  "physical_error_no_interaction": {
+    "physical_score": 1.1695512059404167,
+    "e_conflict_rate": 0.06515786294781867,
+    "e_mean_nn": 0.006205851358948783,
+    "e_avg_same_cell_conflicts": 0.14158841040116518,
+    "e_p10_nn": 0.547098008722722
+  },
+  "spatial_no_interaction": {
+    "pairwise_distance_w1": 1.1493860339767723,
+    "lateral_position_w1": 31.975532639126627,
+    "physical_clearance_violation_rate": 0.037662631946673714,
+    "real_physical_clearance_violation_rate": 0.03084578053892781,
+    "n_pairwise_samples_real": 105914.0,
+    "n_pairwise_samples_gen": 105914.0
+  },
+  "spatial_with_interaction": {
+    "pairwise_distance_w1": 1.4360694780165018,
+    "lateral_position_w1": 30.90119093841628,
+    "physical_clearance_violation_rate": 0.05285420246615179,
+    "real_physical_clearance_violation_rate": 0.03084578053892781,
+    "n_pairwise_samples_real": 105914.0,
+    "n_pairwise_samples_gen": 105914.0
+  }
+}

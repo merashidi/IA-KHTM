@@ -1,0 +1,30 @@
+\begin{table}[t]
+\centering
+\caption{Ablation absolute errors $|\mathrm{generated}-\mathrm{real}|$ (Lebanon; supplement to Table~\ref{tab:ablation}).}
+\label{tab:ablation_errors}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrrr}
+\toprule
+Dir & Model & Conflict err$\downarrow$ & Mean NN err$\downarrow$ & P10 NN err$\downarrow$ & Same-cell err$\downarrow$ & Phys.\ err$\downarrow$ & BLEU-2$\uparrow$ & ADE$\downarrow$ \\
+\midrule
+A & SA-KHTM & 0.118 & 0.18 & 0.20 & 0.213 & 1.695 & 0.466 & 7.11 \\
+A & Sharing only & 0.065 & 0.04 & 0.14 & 0.129 & 1.109 & 0.467 & 7.08 \\
+A & Gap only & 0.064 & 0.27 & 0.03 & 0.158 & 0.429 & 0.417 & 7.34 \\
+A & Proximity only & 0.112 & 0.28 & 0.25 & 0.220 & 2.048 & 0.468 & 6.96 \\
+A & Gap + proximity & 0.072 & 0.36 & 0.08 & 0.158 & 0.816 & 0.416 & 7.46 \\
+A & Gap + sharing & 0.011 & 0.05 & 0.08 & 0.063 & 0.590 & 0.419 & 7.18 \\
+A & Proximity + sharing & 0.075 & 0.17 & 0.19 & 0.155 & 1.494 & 0.469 & 6.85 \\
+A & Full IA-KHTM & 0.022 & 0.15 & 0.03 & 0.080 & 0.344 & 0.417 & 7.37 \\
+\midrule
+B & SA-KHTM & 0.083 & 0.34 & 0.09 & 0.158 & 1.138 & 0.521 & 4.68 \\
+B & Sharing only & 0.093 & 0.32 & 0.10 & 0.171 & 1.335 & 0.521 & 4.69 \\
+B & Gap only & 0.008 & 0.36 & 0.01 & 0.023 & 0.204 & 0.499 & 5.03 \\
+B & Proximity only & 0.085 & 0.21 & 0.10 & 0.157 & 1.269 & 0.515 & 4.77 \\
+B & Gap + proximity & 0.014 & 0.23 & 0.02 & 0.027 & 0.298 & 0.491 & 5.17 \\
+B & Gap + sharing & 0.028 & 0.32 & 0.01 & 0.060 & 0.197 & 0.499 & 5.03 \\
+B & Proximity + sharing & 0.096 & 0.20 & 0.12 & 0.172 & 1.465 & 0.515 & 4.77 \\
+B & Full IA-KHTM & 0.028 & 0.20 & 0.02 & 0.061 & 0.314 & 0.491 & 5.19 \\
+\bottomrule
+\end{tabular}}
+\end{table}

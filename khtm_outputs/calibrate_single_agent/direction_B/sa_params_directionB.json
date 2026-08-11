@@ -1,0 +1,40 @@
+{
+  "direction": "B",
+  "sa_params": {
+    "w_R": 2.6915113432970714,
+    "w_hist_seq": 0.023030066213777456,
+    "w_lateral": 0.17034181463629627,
+    "w_uturn": -0.32832685522943206,
+    "w_inertia": 0.38926530035668194,
+    "lambda_hist": 0.47621597658606146,
+    "tau": 2.766369303461641
+  },
+  "eval": {
+    "jsd": 0.08928709629957234,
+    "avg_bleu_2": 0.5335066851558314,
+    "gen_entropy": 0.445344667350141,
+    "ref_entropy": 0.4337659766030559,
+    "entropy_diff": 0.011578690747085119,
+    "n_generated": 198,
+    "n_reference": 198,
+    "lateral_position_w1": 3.1628549372767427
+  },
+  "eval_markov": {
+    "jsd": 0.12070124106210998,
+    "avg_bleu_2": 0.5421648986640494,
+    "gen_entropy": 0.42661959405408867,
+    "ref_entropy": 0.4337659766030559,
+    "entropy_diff": 0.007146382548967212,
+    "n_generated": 198,
+    "n_reference": 198,
+    "lateral_position_w1": 8.635949066345525
+  },
+  "wall_time_seconds": 2865.2008024000097,
+  "de_calibration": {
+    "final_convergence": 0.007733954676569458,
+    "nfev": 6944,
+    "nit": 120,
+    "success": false,
+    "message": "Maximum number of iterations has been exceeded."
+  }
+}

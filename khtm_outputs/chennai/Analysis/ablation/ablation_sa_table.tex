@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Fixed-parameter SA-KHTM leave-one-out ablation (Chennai) on held-out multi-agent scenarios (12-step / $\sim$6\,s @ 2\,Hz). Interaction is disabled ($w_{\mathrm{gap}}=w_{\mathrm{conflict}}=0$, default sharing). Each row zeroes one calibrated SA component while keeping the remaining SA weights fixed. Scoring matches the IA ablation (truncate generated futures to the real length, then $T_{\mathrm{eval}}=\min(\mathrm{real\_len},\mathrm{horizon})$).}
+\label{tab:ablation_sa_chennai}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Dir & Model & Conflict & Mean NN & P10 NN & Same-cell & Phys.\ err$\downarrow$ & BLEU-2$\uparrow$ & ADE$\downarrow$ & FDE$\downarrow$ & Ablated \\
+\midrule
+A & Real (data) & 0.687 & 4.97 & 0.20 & 0.994 & --- & --- & --- & --- & --- \\
+A & Full SA-KHTM & 0.572 & 4.00 & 0.53 & 0.752 & 2.157 & 0.317 & 6.61 & 11.83 & --- \\
+A & − movement history & 0.570 & 4.00 & 0.53 & 0.751 & 2.150 & 0.317 & 6.61 & 11.80 & history \\
+A & − lateral regularization & 0.572 & 4.00 & 0.53 & 0.752 & 2.157 & 0.317 & 6.61 & 11.83 & lateral \\
+A & − U-turn control & 0.572 & 4.00 & 0.53 & 0.752 & 2.157 & 0.317 & 6.61 & 11.83 & U-turn \\
+A & − inertia/speed & 0.572 & 3.99 & 0.53 & 0.755 & 2.155 & 0.316 & 6.63 & 11.81 & inertia \\
+\bottomrule
+\end{tabular}}
+\end{table}

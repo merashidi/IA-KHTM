@@ -1,0 +1,22 @@
+{
+  "ADE": 5.566506171001579,
+  "FDE": 13.581554073207784,
+  "speed_error": 2.304237849682382,
+  "accel_error": 1.4579320842365049,
+  "n_scenarios": 318,
+  "pairwise_distance_w1": 0.5144223778469688,
+  "lateral_position_w1": 1.6647164438184272,
+  "physical_clearance_violation_rate": 0.034369072576619746,
+  "real_physical_clearance_violation_rate": 0.028746131576320257,
+  "n_pairwise_samples_real": 400680.0,
+  "n_pairwise_samples_gen": 400680.0,
+  "unsupported_transition_rate": 0.005923000987166831,
+  "transition_nll": 0.7431574115164923,
+  "step_length_w1": 0.12963407882332584,
+  "turning_angle_w1": 0.04177338284498472,
+  "reverse_rate_error": 0.0020815665715827637,
+  "group_spread_w1": 0.15090279458041683,
+  "lateral_shift_rate_real": 0.9986510791366906,
+  "lateral_shift_rate_gen": 0.9982014388489209,
+  "lateral_shift_rate_error": 0.00044964028776972587
+}

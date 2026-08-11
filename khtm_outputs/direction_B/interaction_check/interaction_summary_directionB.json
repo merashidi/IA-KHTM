@@ -1,0 +1,26 @@
+{
+  "no_interaction": {
+    "avg_same_cell_conflicts": 0.04938271604938271,
+    "max_same_cell_conflicts": 1,
+    "conflict_rate": 0.04938271604938271,
+    "mean_nn_distance": 5.357482563919035,
+    "p10_nn_distance": 1.6707855851164677,
+    "min_nn_distance": 0.0,
+    "ego_mean_nn_distance": 4.656684820580563,
+    "ego_p10_nn_distance": 1.6707855851164677,
+    "mean_occ_per_active_cell": 1.008230452674897,
+    "mean_unique_cell_ratio": 0.9929453262786596
+  },
+  "with_interaction": {
+    "avg_same_cell_conflicts": 0.6049382716049383,
+    "max_same_cell_conflicts": 2,
+    "conflict_rate": 0.48148148148148145,
+    "mean_nn_distance": 6.989551033432744,
+    "p10_nn_distance": 0.0,
+    "min_nn_distance": 0.0,
+    "ego_mean_nn_distance": 4.7213484333995694,
+    "ego_p10_nn_distance": 0.0,
+    "mean_occ_per_active_cell": 1.109053497942387,
+    "mean_unique_cell_ratio": 0.9135802469135802
+  }
+}

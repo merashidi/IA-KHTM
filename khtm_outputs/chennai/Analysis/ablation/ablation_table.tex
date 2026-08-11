@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\caption{Expanded fixed-parameter IA-KHTM ablation (Chennai) on held-out multi-agent scenarios (12-step / $\sim$6\,s @ 2\,Hz). Columns report \emph{raw} generated physical metrics (Conflict rate, Mean NN, P10 NN, Avg.\ same-cell), the combined physical-error score, and trajectory metrics. \emph{Proximity} denotes the close-proximity conflict weight ($w_{\mathrm{conflict}}$).}
+\label{tab:ablation_chennai}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Dir & Model & Conflict & Mean NN & P10 NN & Same-cell & Phys.\ err$\downarrow$ & BLEU-2$\uparrow$ & ADE$\downarrow$ & FDE$\downarrow$ & $p_{\mathrm{share}}$ \\
+\midrule
+A & Real (data) & 0.687 & 4.97 & 0.20 & 0.994 & --- & --- & --- & --- & --- \\
+A & SA-KHTM & 0.572 & 4.00 & 0.53 & 0.752 & 2.157 & 0.317 & 6.61 & 11.83 & 0.450 \\
+A & Sharing only & 0.678 & 3.77 & 0.28 & 0.964 & 0.683 & 0.316 & 6.62 & 11.82 & 0.588 \\
+A & Gap only & 0.560 & 4.15 & 0.51 & 0.725 & 2.068 & 0.314 & 6.69 & 11.94 & 0.450 \\
+A & Proximity only & 0.549 & 4.88 & 0.50 & 0.703 & 1.895 & 0.303 & 6.98 & 12.52 & 0.450 \\
+A & Gap + proximity & 0.579 & 4.80 & 0.40 & 0.761 & 1.374 & 0.291 & 6.98 & 12.43 & 0.450 \\
+A & Gap + sharing & 0.672 & 3.89 & 0.27 & 0.946 & 0.590 & 0.315 & 6.68 & 11.91 & 0.588 \\
+A & Proximity + sharing & 0.668 & 4.63 & 0.28 & 0.934 & 0.515 & 0.306 & 6.98 & 12.52 & 0.588 \\
+A & Full IA-KHTM & 0.689 & 4.56 & 0.24 & 0.991 & 0.255 & 0.292 & 7.01 & 12.48 & 0.588 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Fixed-parameter SA-KHTM leave-one-out ablation (Lebanon) on held-out multi-agent scenarios (60-step / $\sim$6\,s @ 10\,Hz). Interaction is disabled ($w_{\mathrm{gap}}=w_{\mathrm{conflict}}=0$, default sharing). Each row zeroes one calibrated SA component while keeping the remaining SA weights fixed. Scoring matches the IA ablation (truncate generated futures to the real length, then $T_{\mathrm{eval}}=\min(\mathrm{real\_len},\mathrm{horizon})$).}
+\label{tab:ablation_sa}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+Dir & Model & Conflict & Mean NN & P10 NN & Same-cell & Phys.\ err$\downarrow$ & BLEU-2$\uparrow$ & ADE$\downarrow$ & FDE$\downarrow$ & Ablated \\
+\midrule
+A & Real (data) & 0.641 & 6.59 & 0.15 & 0.911 & --- & --- & --- & --- & --- \\
+A & Full SA-KHTM & 0.523 & 6.77 & 0.35 & 0.698 & 1.695 & 0.466 & 7.11 & 11.08 & --- \\
+A & − movement history & 0.530 & 6.74 & 0.30 & 0.704 & 1.318 & 0.466 & 7.03 & 10.82 & history \\
+A & − lateral regularization & 0.531 & 6.68 & 0.28 & 0.714 & 1.196 & 0.468 & 6.93 & 10.55 & lateral \\
+A & − U-turn control & 0.523 & 6.77 & 0.35 & 0.698 & 1.695 & 0.466 & 7.11 & 11.08 & U-turn \\
+A & − inertia/speed & 0.534 & 6.68 & 0.30 & 0.718 & 1.288 & 0.472 & 6.90 & 10.48 & inertia \\
+\midrule
+B & Real (data) & 0.708 & 6.01 & 0.10 & 1.004 & --- & --- & --- & --- & --- \\
+B & Full SA-KHTM & 0.625 & 5.67 & 0.19 & 0.845 & 1.138 & 0.521 & 4.68 & 7.43 & --- \\
+B & − movement history & 0.624 & 5.68 & 0.19 & 0.843 & 1.139 & 0.522 & 4.67 & 7.41 & history \\
+B & − lateral regularization & 0.624 & 5.65 & 0.20 & 0.845 & 1.227 & 0.522 & 4.66 & 7.39 & lateral \\
+B & − U-turn control & 0.624 & 5.67 & 0.19 & 0.845 & 1.138 & 0.521 & 4.69 & 7.44 & U-turn \\
+B & − inertia/speed & 0.617 & 5.68 & 0.20 & 0.837 & 1.288 & 0.518 & 4.72 & 7.53 & inertia \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,20 @@
+# IA-KHTM Python dependencies (Python 3.9+)
+#
+# Covers: pipeline, KHTM calibration/evaluation, all Analysis scripts, SDP benchmark.
+# PyTorch is NOT listed here — install it separately when running Social LSTM or
+# Trajectron++ (see README Dependencies section).
+#
+# 1) Install PyTorch for your hardware:
+#      CPU only  : pip install torch==2.11.0
+#      CUDA 11.8 : pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu118
+#      CUDA 12.1 : pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu121
+#      CUDA 12.4 : pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu124
+# 2) Install the rest:
+#      pip install -r requirements.txt
+
+numpy==2.4.3
+scipy==1.17.1
+pandas==3.0.1
+matplotlib==3.10.8
+scikit-learn==1.8.0
+Pillow==12.1.1

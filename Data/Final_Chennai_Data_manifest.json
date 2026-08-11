@@ -1,0 +1,69 @@
+{
+  "dataset": "Chennai mixed traffic (Kanagaraj et al., TRB 2015)",
+  "direction_mode": "single",
+  "pipeline_direction": "A",
+  "lane_kf": 1,
+  "coordinate_frame": {
+    "xloc_kf": "longitudinal distance from upstream end (m)",
+    "yloc_kf": "lateral distance from left roadway edge (m)"
+  },
+  "sampling_hz": 2.0,
+  "median_dt_s": 0.5,
+  "keep_flagged_rows": false,
+  "vehicle_type_map": {
+    "1": "motorcycle",
+    "2": "car",
+    "3": "bus",
+    "4": "truck",
+    "5": "light_commercial_vehicle",
+    "6": "auto_rickshaw"
+  },
+  "input_files": [
+    {
+      "file": "ChennaiTrajectoryData2.45-3.00PM.xlsx",
+      "run_id": 1,
+      "rows_raw": 57494,
+      "rows_flagged": 2452,
+      "rows_kept": 55042,
+      "unique_vehicles": 1514,
+      "time_min_s": 3.0,
+      "time_max_s": 901.5
+    },
+    {
+      "file": "ChennaiTrajectoryData3.00-3.15PM.xlsx",
+      "run_id": 2,
+      "rows_raw": 55165,
+      "rows_flagged": 1746,
+      "rows_kept": 53419,
+      "unique_vehicles": 1491,
+      "time_min_s": 2.0,
+      "time_max_s": 908.5
+    }
+  ],
+  "totals": {
+    "rows": 108461,
+    "unique_vehicles": 3005,
+    "runs": 2,
+    "x_range_m": [
+      2.4889906406077795,
+      244.647817664935
+    ],
+    "y_range_m": [
+      -0.05484716720077005,
+      10.93402532825811
+    ],
+    "class_counts": {
+      "motorcycle": 58941,
+      "car": 28029,
+      "bus": 3792,
+      "truck": 381,
+      "light_commercial_vehicle": 1487,
+      "auto_rickshaw": 15831
+    }
+  },
+  "notes": [
+    "Vehicle IDs are not matched across the two Excel files; run_id disambiguates tracks.",
+    "All rows use lane_kf=1 so Voronoi should be built for Direction A only.",
+    "Chennai is sampled at 2 Hz; adjust TIME_SCALE / scenario horizons before training."
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "cf_model": "ACC+CAH (Kesting et al. 2010)",
+  "acc_coolness": 0.99,
+  "road_width_m": 12.0,
+  "mtm_shared": {
+    "s_y0": 0.15,
+    "s_y0t": 0.3,
+    "s_y0b": 0.15,
+    "s_y0bt": 0.25,
+    "lam": 0.4,
+    "tau": 1.0,
+    "lam_dw": 0.7,
+    "p": 0.2,
+    "a_thr": 0.01,
+    "theta_max": 0.2,
+    "r_int": 30.0
+  },
+  "kanagaraj_cf_types": {
+    "motorcycle": {
+      "L": 1.8,
+      "W": 0.6,
+      "v0": 21.5,
+      "T": 0.3,
+      "s0": 0.5,
+      "a_max": 2.0,
+      "b": 2.0
+    },
+    "car": {
+      "L": 4.2,
+      "W": 1.7,
+      "v0": 15.0,
+      "T": 0.8,
+      "s0": 2.0,
+      "a_max": 1.0,
+      "b": 1.0
+    },
+    "bus": {
+      "L": 10.3,
+      "W": 2.1,
+      "v0": 12.0,
+      "T": 1.0,
+      "s0": 2.0,
+      "a_max": 1.0,
+      "b": 1.0
+    },
+    "auto_rickshaw": {
+      "L": 2.6,
+      "W": 0.9,
+      "v0": 5.5,
+      "T": 1.0,
+      "s0": 2.0,
+      "a_max": 1.0,
+      "b": 1.0
+    }
+  },
+  "v0_by_type": {
+    "motorcycle": 7.530327677347367,
+    "car": 7.497315697475266,
+    "bus": 6.631741190143759,
+    "auto_rickshaw": 6.197724467637933
+  },
+  "v_max_over_v0": 1.05,
+  "directions": {
+    "A": {
+      "ADE": 14.341101219040397,
+      "FDE": 25.548982014282092,
+      "speed_error": 5.0198178900545765,
+      "accel_error": 5.737126117770133,
+      "n_scenarios": 442,
+      "pairwise_distance_w1": 0.6010499514692931,
+      "lateral_position_w1": 0.0782244782341236,
+      "physical_clearance_violation_rate": 0.0016250089779501545,
+      "real_physical_clearance_violation_rate": 0.00157114127702363,
+      "n_pairwise_samples_real": 111384.0,
+      "n_pairwise_samples_gen": 111384.0,
+      "unsupported_transition_rate": 0.004178215364249369,
+      "transition_nll": 1.1600194501800085,
+      "step_length_w1": 1.452304668812868,
+      "turning_angle_w1": 0.23817638012259282,
+      "reverse_rate_error": 0.0031783681214421254,
+      "group_spread_w1": 0.39939392710910393,
+      "lateral_shift_rate_real": 0.9825412221144519,
+      "lateral_shift_rate_gen": 0.997090203685742,
+      "lateral_shift_rate_error": 0.014548981571290032,
+      "eval_horizon_steps": 12,
+      "JSD": 0.363721620249461,
+      "BLEU_2": 0.5470423911479017,
+      "conflict_rate": 0.6756855889208829,
+      "mean_nn_distance": 4.2894448809299,
+      "p10_nn_distance": 0.2506395874036526,
+      "avg_same_cell_conflicts": 0.9576625988390693,
+      "mean_occ_per_cell": 1.1843380829410242,
+      "mean_unique_cell_ratio": 0.8631910573087045,
+      "wall_time_seconds": 17.367977100075223
+    }
+  }
+}

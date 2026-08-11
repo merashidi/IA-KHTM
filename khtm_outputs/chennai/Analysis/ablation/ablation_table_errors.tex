@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Ablation absolute errors $|\mathrm{generated}-\mathrm{real}|$ (Chennai; supplement to Table~\ref{tab:ablation_chennai}).}
+\label{tab:ablation_errors_chennai}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrrrrr}
+\toprule
+Dir & Model & Conflict err$\downarrow$ & Mean NN err$\downarrow$ & P10 NN err$\downarrow$ & Same-cell err$\downarrow$ & Phys.\ err$\downarrow$ & BLEU-2$\uparrow$ & ADE$\downarrow$ \\
+\midrule
+A & SA-KHTM & 0.115 & 0.98 & 0.32 & 0.243 & 2.157 & 0.317 & 6.61 \\
+A & Sharing only & 0.010 & 1.21 & 0.08 & 0.031 & 0.683 & 0.316 & 6.62 \\
+A & Gap only & 0.128 & 0.83 & 0.30 & 0.269 & 2.068 & 0.314 & 6.69 \\
+A & Proximity only & 0.138 & 0.09 & 0.29 & 0.292 & 1.895 & 0.303 & 6.98 \\
+A & Gap + proximity & 0.108 & 0.17 & 0.20 & 0.234 & 1.374 & 0.291 & 6.98 \\
+A & Gap + sharing & 0.016 & 1.08 & 0.06 & 0.048 & 0.590 & 0.315 & 6.68 \\
+A & Proximity + sharing & 0.019 & 0.35 & 0.07 & 0.060 & 0.515 & 0.306 & 6.98 \\
+A & Full IA-KHTM & 0.002 & 0.42 & 0.03 & 0.004 & 0.255 & 0.292 & 7.01 \\
+\bottomrule
+\end{tabular}}
+\end{table}

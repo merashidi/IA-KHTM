@@ -1,0 +1,16 @@
+{
+  "w_R": 2.551441338552011,
+  "w_hist_seq": 0.3950795515248644,
+  "w_lateral": 0.05445192651070929,
+  "w_uturn": -0.9144669566993782,
+  "w_inertia": 0.22249160118519828,
+  "lambda_hist": 0.05493489498626092,
+  "tau": 2.620555762588552,
+  "de_calibration": {
+    "final_convergence": 0.008914707978708742,
+    "nfev": 6944,
+    "nit": 120,
+    "success": false,
+    "message": "Maximum number of iterations has been exceeded."
+  }
+}

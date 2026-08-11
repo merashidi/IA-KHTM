@@ -1,0 +1,82 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or the IA-KHTM methodology, please cite the
+  associated IEEE T-ITS article (preferred) and this software repository.
+type: software
+title: "IA-KHTM: Interaction-Aware Kinematic-Historic Transition Model"
+abstract: >-
+  An interpretable two-stage stochastic framework for short-horizon weak-lane
+  multi-agent trajectory generation. IA-KHTM combines data-adaptive Voronoi
+  discretization, single-agent movement-history and kinematic terms, and
+  interaction-aware synchronous multi-agent rollout using gap realism,
+  close-proximity control, and probabilistic cell sharing. The repository
+  includes calibration, benchmarks (SDP, Social LSTM, Trajectron++),
+  ablation, and cross-site evaluation scripts for Lebanon and Chennai.
+authors:
+  - family-names: Rashidi
+    given-names: Mohammad Emad
+    email: m.rashidi@gwu.edu
+    affiliation: >-
+      Department of Civil and Environmental Engineering,
+      The George Washington University, Washington, DC, USA
+  - family-names: Sleiman
+    given-names: Wissam
+    email: sleiman@gwu.edu
+    affiliation: >-
+      Department of Civil and Environmental Engineering,
+      The George Washington University, Washington, DC, USA
+  - family-names: Beigi
+    given-names: Pedram
+    email: beigi@gwu.edu
+    affiliation: >-
+      Department of Civil and Environmental Engineering,
+      The George Washington University, Washington, DC, USA
+  - family-names: Khoueiry
+    given-names: Michel S.
+    email: mskhoueiry@gwu.edu
+    affiliation: >-
+      Department of Civil and Environmental Engineering,
+      The George Washington University, Washington, DC, USA
+  - family-names: Hamdar
+    given-names: Samer
+    email: hamdar@gwu.edu
+    affiliation: >-
+      Department of Civil and Environmental Engineering,
+      The George Washington University, Washington, DC, USA
+license: MIT
+version: "1.0.0"
+date-released: "2026-08-11"
+keywords:
+  - weak-lane traffic
+  - multi-agent trajectory generation
+  - IA-KHTM
+  - Voronoi discretization
+  - stochastic transition model
+  - microscopic traffic simulation
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Rashidi
+      given-names: Mohammad Emad
+    - family-names: Sleiman
+      given-names: Wissam
+    - family-names: Beigi
+      given-names: Pedram
+    - family-names: Khoueiry
+      given-names: Michel S.
+    - family-names: Hamdar
+      given-names: Samer
+  title: >-
+    An Interaction-Aware Kinematic-Historic Transition Model for Weak-Lane
+    Multi-Agent Trajectory Generation
+  journal: IEEE Transactions on Intelligent Transportation Systems
+  year: 2026
+  abstract: >-
+    Weak-lane traffic presents a challenge for short-horizon multi-agent
+    trajectory generation because vehicles interact through flexible
+    two-dimensional spacing rather than strict lane-following rules. This
+    paper proposes IA-KHTM, an interpretable two-stage stochastic framework
+    with Voronoi discretization, kinematic-historic single-agent terms, and
+    interaction-aware multi-agent rollout, and evaluates it on Lebanon and
+    Chennai traffic against SA-KHTM, a self-driven particle model, Social
+    LSTM, and Trajectron++.

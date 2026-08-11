@@ -1,0 +1,110 @@
+# =============================================================================
+# IA-KHTM .gitignore
+# =============================================================================
+# Track: source, docs, license/citation, split manifests, small Voronoi geometry,
+#        reference images, and a thin slice of khtm_outputs (params, metrics,
+#        paper tables, ablation / seed-robustness summaries).
+# Ignore: raw trajectory CSVs, rollouts, plots, third-party PDFs, and junk.
+# =============================================================================
+
+# ----- Python / tooling -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.log
+
+# ----- OS / editor -----
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ----- Large raw / generated trajectory data (host externally) -----
+# Note: on macOS default (case-insensitive) disks, Data/ and data/ are the
+# same folder — never ignore a bare "data/" rule or manifests vanish too.
+/Data/*.csv
+/Data/*.xlsx
+/Data/*.xls
+# Keep small manifests + reference images
+!/Data/*_split_manifest.json
+!/Data/*_manifest.json
+!/Data/Ref_Image_*.png
+
+# Regenerated Lebanon cell sequences (large; rebuild with encode_cell_trajectories.py)
+/cell_trajectories/
+
+# ----- Run outputs & figures -----
+# Ignore heavy regenerable artifacts by default, then re-include directories and
+# a thin reproducibility slice (calibrated params, metrics, paper tables).
+/khtm_outputs/**
+!/khtm_outputs/**/
+
+# Calibrated parameters (paper Table IV)
+!/khtm_outputs/**/*params*.json
+
+# Compact metrics / evaluation summaries (not rollouts)
+!/khtm_outputs/**/metrics*.json
+!/khtm_outputs/**/summary.json
+!/khtm_outputs/**/interaction_summary*.json
+!/khtm_outputs/**/interaction_eval_holdout*.json
+!/khtm_outputs/**/scenario_evaluation_*.json
+
+# Paper comparison tables
+!/khtm_outputs/**/comparison_tables/*.csv
+!/khtm_outputs/**/comparison_tables/*.tex
+!/khtm_outputs/**/comparison_tables/*_meta.json
+!/khtm_outputs/**/comparison_tables/*tables_meta.json
+
+# Ablation + seed-robustness summaries (paper Tables V–VII)
+!/khtm_outputs/**/Analysis/**/*.csv
+!/khtm_outputs/**/Analysis/**/*.tex
+!/khtm_outputs/**/Analysis/**/*.txt
+!/khtm_outputs/**/Analysis/**/*.json
+
+# Final summary tables (skip PNGs)
+!/khtm_outputs/final_summary/*.csv
+!/khtm_outputs/**/final_summary/*.csv
+!/khtm_outputs/**/final_summary/summary.json
+
+# Still keep these out even if a broad rule matches later
+/khtm_outputs/**/rollouts*.json
+/khtm_outputs/**/scenarios_eval_only*.json
+/khtm_outputs/**/generated_trajectories*.json
+/khtm_outputs/**/group_*.json
+/khtm_outputs/**/*.png
+/khtm_outputs/**/*.log
+
+voronoi_plots/
+
+# ----- Chennai intermediates (scripts under chennai/ stay tracked) -----
+chennai/production/
+chennai/voronoi_cells/
+chennai/sensitivity_results/
+chennai/__pycache__/
+chennai/archive/
+
+# ----- Third-party papers (cite DOIs in README; do not redistribute PDFs) -----
+Benchmarks/Papers/
+*.pdf
+
+# ----- Optional local notebooks / scratch -----
+*.tmp
+*.bak
+*~

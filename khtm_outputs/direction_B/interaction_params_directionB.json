@@ -1,0 +1,27 @@
+{
+  "direction": "B",
+  "model": "IA-KHTM",
+  "calibrated_param_names": [
+    "w_gap",
+    "w_conflict",
+    "cell_sharing_prob"
+  ],
+  "disable_bleu_safeguard": false,
+  "loss_config": {
+    "bleu_floor": 0.46,
+    "bleu_floor_penalty": 4.0,
+    "bleu_drop_allowed": 0.04,
+    "bleu_drop_penalty": 4.0,
+    "bleu_objective_weight": 0.75
+  },
+  "best_interaction_params": {
+    "w_gap": 0.7638884663698611,
+    "w_conflict": 0.35381511592953574,
+    "cell_sharing_prob": 0.5771966607189267,
+    "target_median_nn": 5.154432358063968,
+    "target_mean_nn": 6.025450211264592
+  },
+  "best_loss": 0.444522880577892,
+  "nfev": 984,
+  "success": false
+}

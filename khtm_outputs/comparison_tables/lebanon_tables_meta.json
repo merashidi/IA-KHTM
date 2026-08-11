@@ -1,0 +1,30 @@
+{
+  "dataset": "Lebanon",
+  "directions": [
+    "A",
+    "B"
+  ],
+  "results_root": "khtm_outputs",
+  "benchmark_status": {
+    "A": {
+      "SDP Model": "complete",
+      "SDP Model_folder": "self_driven_particle_calibrated",
+      "Social LSTM": "complete",
+      "Social LSTM_folder": "social_lstm",
+      "Trajectron++": "complete",
+      "Trajectron++_folder": "trajectron"
+    },
+    "B": {
+      "SDP Model": "complete",
+      "SDP Model_folder": "self_driven_particle_calibrated",
+      "Social LSTM": "complete",
+      "Social LSTM_folder": "social_lstm",
+      "Trajectron++": "complete",
+      "Trajectron++_folder": "trajectron"
+    }
+  },
+  "tables": [
+    "table1_single_agent",
+    "table2_multi_agent"
+  ]
+}
